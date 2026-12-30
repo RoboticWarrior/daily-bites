@@ -12,7 +12,7 @@ def index_route():
 
 @app.get('/vod')
 def vod_route():
-    return ''
+    return vod()
 
 
 if __name__ == '__main__':

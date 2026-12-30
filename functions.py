@@ -1,13 +1,14 @@
-import requests
+from db_functions import db
+from random import randint
 
 
-def get_verse(book: str, chapter: int, verse: int) -> str:
-    verse_request = requests.get('')
+def vod(generate: bool = False, translation: str = 'kjv', ref: str = 'John3:16'):
+    retvod = ''
 
-    return ''
+    if generate:
+        retvod = db(table='VOD', column='id', value='1')
 
+    else:
+        retvod = db(table='VOD', column='id', value='1')
 
-def vod() -> str:
-    vod_request = requests.get('')
-
-    return ''
+    return retvod
